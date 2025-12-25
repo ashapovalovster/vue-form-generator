@@ -1,0 +1,85 @@
+@import 'variables.scss';
+@import 'bootstrap/scss/bootstrap';
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: $font-family;
+}
+
+body {
+  background: linear-gradient(135deg, $primary-color 0%, $secondary-color 100%);
+  min-height: 100vh;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.form-wrapper + .alert{
+  margin-top: 24px;
+}
+
+.container-main {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.16);
+  }
+
+  &__header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 24px;
+    border: none;
+
+    h5 {
+      margin: 0;
+      font-weight: 600;
+    }
+  }
+
+  &__body {
+    padding: 32px;
+  }
+}
+
+.result {
+  background: #f8f9fa;
+  border-left: 4px solid #667eea;
+  padding: 16px;
+  border-radius: 8px;
+  margin-top: 24px;
+
+  &__title {
+    color: #667eea;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+
+  &__data {
+    background: white;
+    padding: 12px;
+    border-radius: 6px;
+    overflow-x: auto;
+
+    pre {
+      margin: 0;
+      color: #333;
+      font-size: 0.9rem;
+    }
+  }
+}
